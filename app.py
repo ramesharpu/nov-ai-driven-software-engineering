@@ -15,3 +15,8 @@ class Mathematics:
 
     def power(self, a, b):
         return a ** b
+
+    def square_root(self, a):
+        if a < 0:
+            raise ValueError("Cannot take the square root of a negative number.")
+        return a ** 0.5
