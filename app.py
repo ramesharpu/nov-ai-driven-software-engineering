@@ -21,6 +21,7 @@ class Mathematics:
             raise ValueError("Cannot take the square root of a negative number.")
         return a ** 0.5
 
+    # added factorial
     def factorial(self, n):
         if n < 0:
             raise ValueError("Cannot compute factorial of a negative number.")
