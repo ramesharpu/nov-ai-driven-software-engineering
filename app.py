@@ -31,6 +31,7 @@ class Mathematics:
             result *= i
         return result
 
+    # check
     def gcd(self, a, b):
         while b:
             a, b = b, a % b
